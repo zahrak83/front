@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم ثبت نام کاربر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+    <h2>فرم ثبت‌نام</h2>
+
+    <label for="fullname">نام و نام خانوادگی:</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="email">ایمیل:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="password">رمز عبور:</label>
+    <input type="password" id="password" name="password" required>
+
+    <label for="confirm-password">تأیید رمز عبور:</label>
+    <input type="password" id="confirm-password" name="confirm-password" required>
+
+    <label for="phone">شماره تماس:</label>
+    <input type="text" id="phone" name="phone" required>
+
+    <div class="gender">
+        <label>جنسیت:</label>
+        <label><input type="radio" name="gender" value="male" required> مرد</label>
+        <label><input type="radio" name="gender" value="female"> زن</label>
+    </div>
+
+    <label for="city">شهر:</label>
+    <select id="city" name="city" required>
+        <option value="">انتخاب شهر</option>
+        <option value="tehran">تهران</option>
+        <option value="mashhad">مشهد</option>
+        <option value="isfahan">اصفهان</option>
+        <option value="tabriz">تبریز</option>
+        <option value="shiraz">شیراز</option>
+        <option value="ahvaz">اهواز</option>
+        <option value="karaj">کرج</option>
+        <option value="qom">قم</option>
+        <option value="kerman">کرمان</option>
+        <option value="rasht">رشت</option>
+    </select>
+
+    <label for="dob">تاریخ تولد:</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <div class="hobbies">
+        <label>علاقه‌مندی‌ها:</label>
+        <label><input type="checkbox" name="hobbies" value="sports"> ورزش</label>
+        <label><input type="checkbox" name="hobbies" value="music"> موسیقی</label>
+        <label><input type="checkbox" name="hobbies" value="reading"> مطالعه</label>
+        <label><input type="checkbox" name="hobbies" value="travel"> سفر</label>
+    </div>
+
+    <label for="profile">تصویر پروفایل:</label>
+    <input type="file" id="profile" name="profile">
+
+    <label for="about">توضیحات اضافی:</label>
+    <textarea id="about" name="about" rows="8" placeholder="توضیحات خود را وارد کنید..."></textarea>
+
+    <div class="buttons">
+        <button type="submit" class="submit-btn">ثبت‌نام</button>
+        <button type="reset" class="reset-btn">پاک کردن فرم</button>
+    </div>
+</form>
+</body>
+</html>
